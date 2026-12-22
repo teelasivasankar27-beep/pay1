@@ -1,0 +1,11 @@
+{
+  "name": "pay1",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20.11" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "razorpay": "^2.9.4",
+    "@libsql/client": "^0.14.0"
+  }
+}
